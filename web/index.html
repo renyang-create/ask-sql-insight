@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#143b38">
+  <title>查询笔记本 · 问数 SQL Insight</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/echarts.min.js" defer></script>
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳到主要内容</a>
+  <header class="masthead">
+    <div class="masthead-inner frame">
+      <a class="brand" href="#notebook" aria-label="问数 SQL Insight，查询笔记本">
+        <span class="brand-mark" aria-hidden="true"></span><span class="brand-name">问数</span><span class="brand-en" lang="en">SQL Insight</span>
+      </a>
+      <nav class="view-nav" aria-label="工作区导航">
+        <div class="tab-list" role="tablist" aria-label="数据工作区">
+          <a href="#notebook" id="tab-notebook" role="tab" aria-controls="notebook" aria-selected="true" aria-current="page">查询笔记本</a>
+          <a href="#catalog" id="tab-catalog" role="tab" aria-controls="catalog" aria-selected="false" tabindex="-1">数据目录</a>
+          <a href="#checks" id="tab-checks" role="tab" aria-controls="checks" aria-selected="false" tabindex="-1">验收场景</a>
+        </div>
+        <a href="/support.html" class="support-link">智能客服</a>
+      </nav>
+      <span class="engine" id="engine" hidden><span class="db-icon" aria-hidden="true"></span><span id="engine-name"></span></span>
+    </div>
+  </header>
+  <main class="frame" id="main-content" tabindex="-1">
+    <noscript><p class="notice error">请启用 JavaScript，以便提交问题并读取数据库结果。</p></noscript>
+    <section class="view" id="notebook" role="tabpanel" aria-labelledby="tab-notebook">
+      <header class="page-head">
+        <div><h1 tabindex="-1">查询笔记本</h1><p class="pipeline">Python <span aria-hidden="true">→</span> SQL <span aria-hidden="true">→</span> ECharts</p></div>
+        <a class="dataset-link" id="dataset-link" href="#catalog" hidden><span class="meta-label">当前数据集</span><span class="dataset-name"><span id="dataset-name"></span><span class="link-arrow" aria-hidden="true">→</span></span></a>
+      </header>
+      <div class="composer surface">
+        <form id="query-form" class="question-editor" novalidate>
+          <h2><label for="question">业务问题</label></h2>
+          <textarea id="question" name="question" rows="2" required maxlength="180" placeholder="输入指标和时间范围" aria-describedby="question-feedback"></textarea>
+          <p id="question-feedback" class="field-error" role="alert"></p>
+          <div class="editor-actions">
+            <button id="submit-query" class="button primary" type="submit" title="运行查询 (Ctrl / ⌘ + Enter)" aria-keyshortcuts="Control+Enter Meta+Enter"><span class="play-icon" aria-hidden="true"></span><span id="submit-label">运行查询</span></button>
+            <button id="preview-query" class="button secondary" type="button"><span aria-hidden="true" class="code-icon">&lt;/&gt;</span>预览 SQL</button>
+          </div>
+        </form>
+        <aside class="examples-pane" aria-labelledby="examples-title">
+          <div class="pane-title"><h2 id="examples-title">示例问题</h2><span class="meta-label">点击即运行</span></div>
+          <div id="examples"><p class="subtle">正在读取示例…</p></div>
+        </aside>
+      </div>
+      <p id="query-status" class="sr-only" role="status" aria-atomic="true"></p>
+      <section id="result-area" class="result-area" aria-label="查询输出"><p class="notice subtle">等待查询。</p></section>
+    </section>
+    <section class="view" id="catalog" role="tabpanel" aria-labelledby="tab-catalog" hidden>
+      <header class="page-head"><div><h1 tabindex="-1">数据目录</h1><p>表结构与指标口径</p></div></header>
+      <p id="catalog-status" class="sr-only" role="status" aria-atomic="true"></p>
+      <div id="catalog-content"><p class="notice working">正在读取数据目录…</p></div>
+    </section>
+    <section class="view" id="checks" role="tabpanel" aria-labelledby="tab-checks" hidden>
+      <header class="page-head"><div><h1 tabindex="-1">验收场景</h1><p>预期结果与实际结果</p></div><button class="button secondary" id="run-checks" type="button">重新验收</button></header>
+      <p id="checks-status" class="sr-only" role="status" aria-atomic="true"></p>
+      <div id="checks-content"></div>
+    </section>
+  </main>
+</body>
+</html>

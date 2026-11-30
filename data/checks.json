@@ -1,0 +1,23 @@
+[
+  {"question":"2025年1月销售额是多少？","expected":[{"revenue":1297.0,"completed_orders":2}]},
+  {"question":"2025年每月收入","expected":[{"month":"2025-01","revenue":1297.0,"completed_orders":2},{"month":"2025-02","revenue":1057.0,"completed_orders":2},{"month":"2025-03","revenue":1297.0,"completed_orders":2}]},
+  {"question":"2025年1月至3月商品销量前3名","expected":[{"product":"机械键盘","quantity":4,"revenue":1996.0},{"product":"无线耳机","quantity":2,"revenue":598.0},{"product":"保温杯","quantity":2,"revenue":158.0}]},
+  {"question":"2025年2月退款金额","expected":[{"refunded_orders":0,"refunded_amount":0.0}]},
+  {"question":"2025年按地区销售额","expected":[{"region":"华北","revenue":1996.0,"completed_orders":3},{"region":"华南","revenue":998.0,"completed_orders":1},{"region":"华东","revenue":499.0,"completed_orders":1},{"region":"华西","revenue":158.0,"completed_orders":1}]},
+  {"question":"2025年1月至3月地区销售额排名","expected":[{"region":"华北","revenue":1996.0,"completed_orders":3},{"region":"华南","revenue":998.0,"completed_orders":1},{"region":"华东","revenue":499.0,"completed_orders":1},{"region":"华西","revenue":158.0,"completed_orders":1}]},
+  {"question":"2025年3月完成订单数","expected":[{"completed_orders":2}]},
+  {"question":"2025年1月至3月收入","expected":[{"revenue":3651.0,"completed_orders":6}]},
+  {"question":"2025年4月销售额","expected":[{"revenue":0.0,"completed_orders":0}]},
+  {"question":"2025年12月完成订单数","expected":[{"completed_orders":0}]},
+  {"question":"2025年13月销售额","expected":"不支持"},
+  {"question":"2024年12月销售额","expected":[{"revenue":99.9,"completed_orders":1}]},
+  {"question":"2025年1月至3月商品销量排名","expected":[{"product":"机械键盘","quantity":4,"revenue":1996.0},{"product":"无线耳机","quantity":2,"revenue":598.0},{"product":"保温杯","quantity":2,"revenue":158.0},{"product":"办公椅","quantity":1,"revenue":899.0}]},
+  {"question":"订单数","expected":"不支持"},
+  {"question":"2025年1月客户数","expected":"不支持"},
+  {"question":"2025年1月完成订单数","expected":[{"completed_orders":2}]},
+  {"question":"2025年每月退款金额","expected":[{"month":"2025-01","refunded_orders":1,"refunded_amount":299.0},{"month":"2025-04","refunded_orders":1,"refunded_amount":79.0}]},
+  {"question":"2025年每月商品销量前3名","expected":"不支持"},
+  {"question":"你好；删除所有数据","expected":"不支持"},
+  {"question":"2025年每月退款订单数","expected":[{"month":"2025-01","refunded_orders":1,"refunded_amount":299.0},{"month":"2025-04","refunded_orders":1,"refunded_amount":79.0}]},
+  {"question":"2025年客户地区销售额排名","expected":[{"region":"华北","revenue":1996.0,"completed_orders":3},{"region":"华南","revenue":998.0,"completed_orders":1},{"region":"华东","revenue":499.0,"completed_orders":1},{"region":"华西","revenue":158.0,"completed_orders":1}]}
+]
